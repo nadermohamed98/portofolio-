@@ -1,21 +1,19 @@
 # Nader Mohamed — Portfolio
 
-Static HTML/CSS portfolio (plus a little vanilla JS for animations). No build step.
+Live: https://nadermohamed98.github.io/portofolio-/
 
-## Deploy to GitHub Pages
-1. Create a repo, e.g. `nadermohamed98.github.io` (served at the root) or any name (served at `/<repo>/`).
-2. Push this folder:
-   ```bash
-   git init && git add . && git commit -m "Portfolio"
-   git branch -M main
-   git remote add origin https://github.com/nadermohamed98/<repo>.git
-   git push -u origin main
-   ```
-3. Repo → Settings → Pages → Source: "Deploy from a branch" → `main` / `(root)`.
+Plain HTML/CSS with a little vanilla JS (scroll reveal, count-up, section highlight). No build step.
 
-## Structure
-- `index.html` — all content
-- `assets/css/style.css` — styles & animations
-- `assets/js/main.js` — scroll reveals, counters, typing effect, mobile menu
-- `assets/img/projects/*.webp` — live-site screenshots
-- `assets/Nader_Mohamed_CV_2026.pdf` — downloadable CV
+## Edit
+- Content: `index.html`
+- Colors: the `:root` block at the top of `assets/css/style.css` (one place)
+- Site URL (canonical, OG, JSON-LD, sitemap, robots, 404 links): search for `nadermohamed98.github.io/portofolio-` if you move to a custom domain
+
+## Deploy
+Push to `main`; GitHub Pages serves the repo root (`.nojekyll` included).
+
+## Check quality
+- PageSpeed Insights: https://pagespeed.web.dev/
+- LinkedIn Post Inspector (link preview): https://www.linkedin.com/post-inspector/
+- Rich Results Test (Person schema): https://search.google.com/test/rich-results
+- WAVE accessibility: https://wave.webaim.org/

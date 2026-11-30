@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nadermohamed98.github.io/portofolio-/sitemap.xml

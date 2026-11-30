@@ -3,366 +3,426 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nader Mohamed — Senior Software Engineer & Backend Team Lead</title>
-  <meta name="description" content="Nader Mohamed — Senior Software Engineer and Backend Team Lead in Cairo. Laravel, multi-tenant e-commerce, payment gateways, ERP integration and AI-powered features.">
-  <meta property="og:title" content="Nader Mohamed — Senior Software Engineer">
-  <meta property="og:description" content="Laravel, multi-tenant e-commerce, 7 payment gateways, ERP integration and AI-powered features.">
-  <meta property="og:image" content="assets/img/nader.webp">
-  <meta name="theme-color" content="#07080f">
+  <title>Nader Mohamed: Backend Team Lead &amp; Software Engineer</title>
+  <meta name="description" content="I'm Nader, a backend team lead in Cairo. I design and run the systems behind e-commerce brands: multi-tenant platforms, payment gateways, ERP integrations and AI features.">
+  <!-- Site base URL: change here if you move to a custom domain -->
+  <link rel="canonical" href="https://nadermohamed98.github.io/portofolio-/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nadermohamed98.github.io/portofolio-/">
+  <meta property="og:title" content="Nader Mohamed: Backend Team Lead">
+  <meta property="og:description" content="I design and run the systems behind e-commerce brands: one codebase for 9+ brands, 7 payment gateways, ERP sync and AI features.">
+  <meta property="og:image" content="https://nadermohamed98.github.io/portofolio-/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#240C0E">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nader Mohamed",
+    "jobTitle": "Backend Team Lead & Senior Software Engineer",
+    "url": "https://nadermohamed98.github.io/portofolio-/",
+    "image": "https://nadermohamed98.github.io/portofolio-/assets/img/nader-office.webp",
+    "email": "mailto:nadermohamed.19980@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Helwan University" },
+    "knowsAbout": ["Laravel", "PHP", "Multi-tenant architecture", "Payment gateway integration", "ERP integration", "MySQL", "Redis", "DevOps", "OpenAI API"],
+    "sameAs": ["https://github.com/nadermohamed98", "https://www.linkedin.com/in/nader-mohamed-54393b191"]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <script>
+    document.documentElement.classList.add('js');
+    // Safety net: if main.js never runs, show everything.
+    setTimeout(function () { if (!window.__ready) document.documentElement.classList.remove('js'); }, 2500);
+  </script>
 </head>
 <body>
-
-  <!-- Animated background -->
-  <div class="bg" aria-hidden="true">
-    <div class="blob b1"></div>
-    <div class="blob b2"></div>
-    <div class="blob b3"></div>
-    <div class="grid-overlay"></div>
-  </div>
+  <a class="skip" href="#content">Skip to content</a>
   <div class="progress" aria-hidden="true"></div>
 
-  <!-- Nav -->
-  <header class="nav" id="nav">
-    <a href="#top" class="logo" aria-label="Home">
-      <span class="logo-mark">N</span><span class="logo-text">Nader<span class="dot">.</span></span>
-    </a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#titan">Titan</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="btn btn-sm btn-glow">Let's talk</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
-  </header>
+  <div class="layout">
 
-  <main id="top">
+    <!-- ============ Left column ============ -->
+    <aside class="side">
+      <div class="side-inner">
+        <img class="avatar" src="assets/img/nader-avatar.webp" alt="Nader Mohamed" width="256" height="256" fetchpriority="high">
+        <h1 class="name">Nader Mohamed</h1>
+        <p class="title">Backend Team Lead · Senior Software Engineer</p>
+        <p class="tagline">I design the systems behind brands people buy from every day, and I lead the team that keeps them running.</p>
 
-    <!-- Hero -->
-    <section class="hero container">
-      <div class="hero-text">
-        <p class="eyebrow reveal"><span class="pulse"></span> Available for Backend / AI Engineer roles</p>
-        <h1 class="reveal">
-          Hi, I'm <span class="grad-text">Nader Mohamed</span>.<br>
-          I build <em class="serif">platforms that scale</em>.
-        </h1>
-        <p class="role reveal">
-          <span class="mono">&gt;</span> <span id="typed" class="typed">Senior Software Engineer</span><span class="caret"></span>
-        </p>
-        <p class="lead reveal">
-          5+ years designing and scaling API-driven platforms with PHP, Laravel and Next.js.
-          Core contributor to <strong>Titan</strong>, a multi-tenant e-commerce engine powering 9+ brands
-          from one codebase, plus payments, ERP integrations and OpenAI-powered features.
-        </p>
-        <div class="cta reveal">
-          <a href="#work" class="btn btn-glow">View live projects <span class="arrow">→</span></a>
-          <a href="assets/Nader_Mohamed_CV_2026.pdf" class="btn btn-ghost" download>Download CV <span class="arrow">↓</span></a>
-        </div>
-        <div class="socials reveal">
-          <a href="https://github.com/nadermohamed98" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/nader-mohamed-54393b191" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.6V9h3.5v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
-          </a>
-          <a href="mailto:nadermohamed.19980@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4 7.4V17h16V7.4l-8 4.8Zm0-2.3L19.2 7H4.8L12 9.9Z"/></svg>
-          </a>
-          <span class="loc"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7Zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg>Cairo, Egypt</span>
+        <nav class="index" aria-label="Sections">
+          <a href="#about"><span class="ln"></span>About</a>
+          <a href="#principles"><span class="ln"></span>How I work</a>
+          <a href="#decisions"><span class="ln"></span>Decisions</a>
+          <a href="#titan"><span class="ln"></span>Titan</a>
+          <a href="#work"><span class="ln"></span>Live work</a>
+          <a href="#experience"><span class="ln"></span>Experience</a>
+          <a href="#contact"><span class="ln"></span>Contact</a>
+        </nav>
+
+        <div class="side-foot">
+          <a class="btn" href="assets/Nader_Mohamed_CV_2026.pdf" download>Download CV</a>
+          <div class="icons">
+            <a href="https://github.com/nadermohamed98" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/nader-mohamed-54393b191" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.6V9h3.5v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
+            </a>
+            <a href="mailto:nadermohamed.19980@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4 7.4V17h16V7.4l-8 4.8Zm0-2.3L19.2 7H4.8L12 9.9Z"/></svg>
+            </a>
+          </div>
+          <p class="where">Cairo, Egypt · Arabic, English, some German</p>
         </div>
       </div>
+    </aside>
 
-      <div class="hero-visual reveal">
-        <div class="portrait">
-          <div class="ring"></div>
-          <img src="assets/img/nader.webp" alt="Portrait of Nader Mohamed" width="640" height="640">
+    <!-- ============ Right column ============ -->
+    <main id="content" class="main">
+
+      <!-- About -->
+      <section id="about" class="block">
+        <h2 class="label">About</h2>
+        <div class="prose reveal">
+          <p class="lede">I've spent the last five years building backends that take real orders and real money, for brands like <strong>AbuAuf</strong>, <strong>Salé Sucré</strong>, <strong>Sally Helmy</strong> and <strong>El Gouna</strong>.</p>
+          <p>Today I lead the backend team at <strong>MitchDesigns</strong> in Cairo: backend and frontend developers and QA, shipping for 15+ brands. Most of my time goes into <strong>Titan</strong>, the multi-tenant commerce platform we built so that nine brands could run on one codebase instead of nine. I wrote roughly half of its 6,000+ commits.</p>
+          <p>I care about the parts customers never see: checkout that doesn't double-charge, an order that reaches the ERP even when the ERP is down, a deploy pipeline per client so nobody is afraid of Friday. I studied Computers &amp; Artificial Intelligence at Helwan University, and I still enjoy putting AI to work where it actually helps, in the product and in how my team builds.</p>
         </div>
-        <div class="float-card fc1"><span class="ico">⚡</span><div><b>Laravel</b><small>Filament · Livewire</small></div></div>
-        <div class="float-card fc2"><span class="ico">💳</span><div><b>7 Gateways</b><small>MPGS · Stripe · Paymob</small></div></div>
-        <div class="float-card fc3"><span class="ico">✦</span><div><b>AI-Powered</b><small>OpenAI · Claude Code</small></div></div>
-      </div>
-    </section>
+        <dl class="numbers reveal">
+          <div><dt>Years building backends</dt><dd><span class="count" data-to="5">5</span>+</dd></div>
+          <div><dt>Brands on one codebase</dt><dd><span class="count" data-to="9">9</span>+</dd></div>
+          <div><dt>Payment gateways integrated</dt><dd><span class="count" data-to="7">7</span></dd></div>
+          <div><dt>Commits on Titan, ~half mine</dt><dd><span class="count" data-to="6000">6,000</span>+</dd></div>
+        </dl>
+      </section>
 
-    <!-- Stats -->
-    <section class="container stats">
-      <div class="stat reveal"><b class="count" data-to="5" data-suffix="+">0</b><span>Years of experience</span></div>
-      <div class="stat reveal"><b class="count" data-to="15" data-suffix="+">0</b><span>Brands delivered</span></div>
-      <div class="stat reveal"><b class="count" data-to="6000" data-suffix="+">0</b><span>Commits on Titan (~50% mine)</span></div>
-      <div class="stat reveal"><b class="count" data-to="7">0</b><span>Payment gateways integrated</span></div>
-    </section>
-
-    <!-- Clients marquee -->
-    <section class="marquee" aria-label="Clients">
-      <div class="marquee-track">
-        <span>El Gouna</span><i>✦</i><span>AbuAuf</span><i>✦</i><span>Koueider</span><i>✦</i><span>SaleSucre</span><i>✦</i><span>Sally Helmy</span><i>✦</i><span>SmartLight</span><i>✦</i><span>Ecral</span><i>✦</i><span>9 Crimes</span><i>✦</i><span>Exception Group</span><i>✦</i><span>Kemetland</span><i>✦</i><span>AsadTech</span><i>✦</i><span>Rihlati</span><i>✦</i><span>Mffco</span><i>✦</i><span>Naseej</span><i>✦</i><span>Joula Jewelry</span><i>✦</i><span>Lychee Egypt</span><i>✦</i>
-        <span aria-hidden="true">El Gouna</span><i>✦</i><span aria-hidden="true">AbuAuf</span><i>✦</i><span aria-hidden="true">Koueider</span><i>✦</i><span aria-hidden="true">SaleSucre</span><i>✦</i><span aria-hidden="true">Sally Helmy</span><i>✦</i><span aria-hidden="true">SmartLight</span><i>✦</i><span aria-hidden="true">Ecral</span><i>✦</i><span aria-hidden="true">9 Crimes</span><i>✦</i><span aria-hidden="true">Exception Group</span><i>✦</i><span aria-hidden="true">Kemetland</span><i>✦</i><span aria-hidden="true">AsadTech</span><i>✦</i><span aria-hidden="true">Rihlati</span><i>✦</i><span aria-hidden="true">Mffco</span><i>✦</i><span aria-hidden="true">Naseej</span><i>✦</i><span aria-hidden="true">Joula Jewelry</span><i>✦</i><span aria-hidden="true">Lychee Egypt</span><i>✦</i>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section class="container section about" id="about">
-      <div class="about-img reveal">
-        <img src="assets/img/nader-office.webp" alt="Nader at the MitchDesigns office" width="512" height="512" loading="lazy">
-        <div class="badge-edu">
-          <small>B.Sc.</small>
-          <b>Computers &amp; Artificial Intelligence</b>
-          <span>Helwan University · 2016 – 2021</span>
+      <!-- Principles -->
+      <section id="principles" class="block">
+        <h2 class="label">How I work</h2>
+        <div class="principles">
+          <article class="principle reveal">
+            <span class="num">01</span>
+            <h3>Own it end to end</h3>
+            <p>I don't hand off at the API boundary. I design the schema, write the code, set up the CI/CD and the server, and I'm the one who looks when it breaks. Docker, Nginx, GitHub Actions, Cloudflare and Hetzner are part of the job, not someone else's.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="num">02</span>
+            <h3>Design for the failure case</h3>
+            <p>Gateways time out, banks retry callbacks and ERPs go offline. So callbacks are idempotent, orders lock, ERP sync is queued and retried, and stale orders get cleaned up by a job instead of by a support ticket.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="num">03</span>
+            <h3>Build it once, configure it many times</h3>
+            <p>When the fifth brand asks for the same checkout, it's time to stop copying code. I'd rather invest in one well-shaped platform and let tenants, countries and cities differ through configuration.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="num">04</span>
+            <h3>Use AI, keep the ownership</h3>
+            <p>I brought AI coding agents into my team's workflow for writing, reviewing, testing and documenting, always with a human reviewing what ships. The speed is real. The responsibility doesn't move.</p>
+          </article>
         </div>
-      </div>
-      <div class="about-text">
-        <p class="kicker reveal">01 — About</p>
-        <h2 class="reveal">Backend engineer who owns the <em class="serif">whole pipeline</em>, from schema to server.</h2>
-        <p class="reveal">I lead a backend team at <strong>MitchDesigns</strong>, delivering e-commerce platforms and web apps for 15+ brands across Egypt and the region. My day-to-day spans API design, multi-tenancy, payment flows, ERP sync, MySQL tuning and the DevOps that ships it all.</p>
-        <p class="reveal">I use AI responsibly, both inside products (OpenAI-powered content, imagery and SEO) and as part of how my team works (AI coding agents for building, reviewing and testing), while keeping full ownership of quality, security and architecture.</p>
-        <ul class="facts reveal">
-          <li><span>Languages</span>Arabic (Native) · English (Professional) · German (Basic)</li>
-          <li><span>Certifications</span>Udacity: Full-Stack Advanced, Back-End Professional, Front-End</li>
-          <li><span>Seeking</span>Software Engineer · Backend Engineer · AI Engineer</li>
-        </ul>
-      </div>
-    </section>
+      </section>
 
-    <!-- Work -->
-    <section class="container section" id="work">
-      <div class="section-head">
-        <p class="kicker reveal">02 — Live work</p>
-        <h2 class="reveal">Production sites, <em class="serif">real customers</em>.</h2>
-        <p class="reveal muted">A selection of live platforms I've engineered the backend for: checkout, payments, delivery logic, admin and APIs.</p>
-      </div>
+      <!-- Decisions -->
+      <section id="decisions" class="block">
+        <h2 class="label">Decisions I made</h2>
+        <p class="intro reveal">A portfolio of screenshots doesn't say much about a backend. These are some of the calls I made, why I made them, and what they cost.</p>
 
-      <div class="projects">
+        <div class="decisions">
+          <details class="decision reveal" open>
+            <summary><span class="d-tag">Architecture</span><h3>One multi-tenant codebase for 9+ brands</h3><span class="chev" aria-hidden="true"></span></summary>
+            <dl>
+              <dt>Context</dt><dd>Each brand had similar needs (catalog, checkout, delivery, loyalty) but different countries, payment methods and rules. Separate codebases meant fixing the same bug nine times.</dd>
+              <dt>Decision</dt><dd>One modular Laravel codebase (Titan) with per-tenant modules and country-scoped catalog, pricing and payments.</dd>
+              <dt>Trade-off</dt><dd>Every change has to be safe for every tenant, and configuration becomes a product of its own. That takes more discipline in reviews and testing.</dd>
+              <dt>Outcome</dt><dd>Nine brands live on one platform. A fix or feature built once reaches all of them.</dd>
+            </dl>
+          </details>
 
-        <article class="project reveal featured">
-          <a class="shot" href="https://www.sallyhelmy.com/" target="_blank" rel="noopener">
-            <div class="browser"><i></i><i></i><i></i><span>sallyhelmy.com</span></div>
-            <img src="assets/img/projects/sallyhelmy.webp" alt="Sally Helmy website" loading="lazy">
-          </a>
-          <div class="info">
-            <div class="tags"><span>Titan</span><span>E-commerce</span><span>Gifting</span></div>
-            <h3>Sally Helmy</h3>
-            <p>Luxury flowers &amp; gifting store running on Titan, with delivery time slots from branch hours, gift orders, zone-based shipping fees and loyalty points.</p>
-            <a href="https://www.sallyhelmy.com/" target="_blank" rel="noopener" class="link">Visit live site ↗</a>
-          </div>
-        </article>
+          <details class="decision reveal">
+            <summary><span class="d-tag">Payments</span><h3>Strategy pattern for 7 gateways and 11 methods</h3><span class="chev" aria-hidden="true"></span></summary>
+            <dl>
+              <dt>Context</dt><dd>Brands needed MPGS, Paymob, Stripe, Geidea, N-Genius, Amazon Payment Services and Apple Pay, plus cash or card on delivery, bank transfer and wallet. Which ones depended on tenant, country and even city.</dd>
+              <dt>Decision</dt><dd>A common payment contract with one strategy per gateway, selected by configuration. Refunds (full and partial), callbacks and a transaction log are shared concerns.</dd>
+              <dt>Trade-off</dt><dd>Gateways don't fit one shape perfectly, so the contract needs careful edges for 3-D Secure, tokenization and hosted pages.</dd>
+              <dt>Outcome</dt><dd>Adding or switching a gateway for a brand is a contained change, with an admin UI to trace every transaction.</dd>
+            </dl>
+          </details>
 
-        <article class="project reveal">
-          <a class="shot" href="https://www.abuauf.com/en" target="_blank" rel="noopener">
-            <div class="browser"><i></i><i></i><i></i><span>abuauf.com</span></div>
-            <img src="assets/img/projects/abuauf.webp" alt="AbuAuf website" loading="lazy">
-          </a>
-          <div class="info">
-            <div class="tags"><span>Titan</span><span>ERP Sync</span><span>Multi-country</span></div>
-            <h3>AbuAuf</h3>
-            <p>One of Egypt's best-known coffee &amp; nuts brands. Country-scoped catalog, nearest-branch delivery, ERP order sync and the AbuAuf Dynamic Links partner API.</p>
-            <a href="https://www.abuauf.com/en" target="_blank" rel="noopener" class="link">Visit live site ↗</a>
-          </div>
-        </article>
+          <details class="decision reveal">
+            <summary><span class="d-tag">Incident</span><h3>Re-engineering MPGS 3-D Secure in production</h3><span class="chev" aria-hidden="true"></span></summary>
+            <dl>
+              <dt>Context</dt><dd>Live card authentications were failing on the Mastercard gateway (MPGS 3DS2). Customers were dropping out at the most expensive step.</dd>
+              <dt>Decision</dt><dd>I moved authentication to a browser-based flow with status polling, instead of relying on the path that was failing.</dd>
+              <dt>Trade-off</dt><dd>More moving parts on the client and a polling loop to get right. I accepted that in exchange for an authentication flow we could observe and control.</dd>
+              <dt>Outcome</dt><dd>The live failures were fixed, and I wrote the technical reports the partner banks needed.</dd>
+            </dl>
+          </details>
 
-        <article class="project reveal">
-          <a class="shot" href="https://www.salesucre.com/" target="_blank" rel="noopener">
-            <div class="browser"><i></i><i></i><i></i><span>salesucre.com</span></div>
-            <img src="assets/img/projects/salesucre.webp" alt="Salé Sucré website" loading="lazy">
-          </a>
-          <div class="info">
-            <div class="tags"><span>Titan</span><span>Payments</span><span>Delivery</span></div>
-            <h3>Salé Sucré</h3>
-            <p>Premium patisserie e-commerce with area-based delivery, flash sales, bundles, coupons and multiple online payment methods.</p>
-            <a href="https://www.salesucre.com/" target="_blank" rel="noopener" class="link">Visit live site ↗</a>
-          </div>
-        </article>
+          <details class="decision reveal">
+            <summary><span class="d-tag">Integration</span><h3>Queued, fault-tolerant ERP sync</h3><span class="chev" aria-hidden="true"></span></summary>
+            <dl>
+              <dt>Context</dt><dd>Orders had to reach the brands' ERPs (TIT, Microsoft Dynamics). Those systems aren't always fast or available.</dd>
+              <dt>Decision</dt><dd>Never call the ERP inside checkout. Orders sync through queued jobs with retries, so the store keeps selling when the ERP is down.</dd>
+              <dt>Trade-off</dt><dd>Eventual consistency: the ERP may lag behind the store briefly, and failures need visibility instead of exceptions.</dd>
+              <dt>Outcome</dt><dd>Checkout stays independent of third-party uptime, and orders catch up automatically.</dd>
+            </dl>
+          </details>
 
-        <article class="project reveal">
-          <a class="shot" href="https://www.smartlighteg.com/" target="_blank" rel="noopener">
-            <div class="browser"><i></i><i></i><i></i><span>smartlighteg.com</span></div>
-            <img src="assets/img/projects/smartlight.webp" alt="SmartLight website" loading="lazy">
-          </a>
-          <div class="info">
-            <div class="tags"><span>Titan</span><span>Flash sales</span><span>Bilingual</span></div>
-            <h3>SmartLight</h3>
-            <p>LED lighting retailer with Arabic/English storefront, countdown flash sales, bundles and campaign offers, all managed from the Titan admin.</p>
-            <a href="https://www.smartlighteg.com/" target="_blank" rel="noopener" class="link">Visit live site ↗</a>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <a class="shot" href="https://www.ecral.com/" target="_blank" rel="noopener">
-            <div class="browser"><i></i><i></i><i></i><span>ecral.com</span></div>
-            <img src="assets/img/projects/ecral.webp" alt="Ecral website" loading="lazy">
-          </a>
-          <div class="info">
-            <div class="tags"><span>Booking</span><span>Payments</span><span>Refunds</span></div>
-            <h3>Ecral</h3>
-            <p>Car rental &amp; limousine booking platform with card payments, automatic refunds and InstaPay / bank-transfer refund flows.</p>
-            <a href="https://www.ecral.com/" target="_blank" rel="noopener" class="link">Visit live site ↗</a>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <a class="shot" href="https://www.rihlati.com/en" target="_blank" rel="noopener">
-            <div class="browser"><i></i><i></i><i></i><span>rihlati.com</span></div>
-            <img src="assets/img/projects/rihlati.webp" alt="Rihlati website" loading="lazy">
-          </a>
-          <div class="info">
-            <div class="tags"><span>Laravel 12</span><span>Filament 3</span><span>CMS</span></div>
-            <h3>Rihlati</h3>
-            <p>Umrah package booking platform. Built the Laravel 12 + Filament 3 admin panel and the modular CMS back end behind it.</p>
-            <a href="https://www.rihlati.com/en" target="_blank" rel="noopener" class="link">Visit live site ↗</a>
-          </div>
-        </article>
-
-        <article class="project reveal">
-          <a class="shot" href="https://www.exception-group.com/" target="_blank" rel="noopener">
-            <div class="browser"><i></i><i></i><i></i><span>exception-group.com</span></div>
-            <img src="assets/img/projects/exception.webp" alt="Exception Group website" loading="lazy">
-          </a>
-          <div class="info">
-            <div class="tags"><span>E-commerce</span><span>Egypt &amp; KSA</span><span>RTL</span></div>
-            <h3>Exception Group</h3>
-            <p>Patisserie chain storefront serving Egypt and Saudi Arabia, with per-country stores, branch selection, custom cake orders and an Arabic-first experience.</p>
-            <a href="https://www.exception-group.com/" target="_blank" rel="noopener" class="link">Visit live site ↗</a>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Titan -->
-    <section class="container section" id="titan">
-      <div class="titan reveal">
-        <div class="titan-head">
-          <p class="kicker">03 — Flagship</p>
-          <h2>Titan <em class="serif">— one codebase, 9+ brands.</em></h2>
-          <p class="muted">A multi-tenant, multi-country headless e-commerce platform. Laravel 11, Filament 3, Livewire, MySQL, Redis. Aug 2024 – Nov 2026.</p>
-          <div class="brand-chips">
-            <span>Sally Helmy</span><span>SaleSucre</span><span>Koueider</span><span>9 Crimes</span><span>ASN</span><span>SmartLight</span><span>AbuAuf</span><span>Axton</span><span>Jaad</span>
-          </div>
+          <details class="decision reveal">
+            <summary><span class="d-tag">Geo</span><h3>Swappable maps and spatial branch matching</h3><span class="chev" aria-hidden="true"></span></summary>
+            <dl>
+              <dt>Context</dt><dd>Delivery depends on the nearest branch and its hours, and fees depend on district, distance or tier. Map providers differ in cost and coverage.</dd>
+              <dt>Decision</dt><dd>A provider interface (Geoapify, Nominatim, Google Maps) and MySQL spatial queries for nearest-branch matching. Delivery slots come from branch hours.</dd>
+              <dt>Trade-off</dt><dd>Each provider returns slightly different results, so the abstraction has to normalize them.</dd>
+              <dt>Outcome</dt><dd>Brands choose a provider by cost or coverage without code changes.</dd>
+            </dl>
+          </details>
         </div>
-        <div class="feature-grid">
-          <div class="feature spot"><span class="f-ico">🏗️</span><h4>Multi-tenant core</h4><p>Per-tenant modules with country-scoped catalog, pricing and payments.</p></div>
-          <div class="feature spot"><span class="f-ico">🛒</span><h4>Checkout &amp; orders</h4><p>Coupons, vouchers, flash sales, bundles, gift orders, stock reservation, order locking, Arabic PDF invoices.</p></div>
-          <div class="feature spot"><span class="f-ico">📍</span><h4>Geolocation</h4><p>Swappable map providers, spatial nearest-branch matching, distance &amp; tier-based shipping.</p></div>
-          <div class="feature spot"><span class="f-ico">🎁</span><h4>Loyalty &amp; growth</h4><p>Loyalty points, pay-with-points, membership tiers, segment coupons and campaign games.</p></div>
-          <div class="feature spot"><span class="f-ico">🔐</span><h4>Auth &amp; security</h4><p>OTP &amp; passwordless login via SMS/WhatsApp with Twilio fallback, Google/Apple sign-in, RBAC, audit logs.</p></div>
-          <div class="feature spot"><span class="f-ico">⚙️</span><h4>APIs &amp; admin</h4><p>REST APIs for web, mobile &amp; driver apps, OpenAPI docs, 80+ Filament resources, Redis caching with warming.</p></div>
+      </section>
+
+      <!-- Titan diagram -->
+      <section id="titan" class="block">
+        <h2 class="label">Titan, at a glance</h2>
+        <p class="intro reveal">A headless, multi-tenant, multi-country commerce platform. Laravel 11, Filament 3, Livewire, MySQL and Redis, from August 2024 to today.</p>
+        <figure class="diagram reveal">
+          <div class="diagram-scroll" tabindex="0" role="region" aria-label="Titan architecture diagram, scrollable">
+            <svg viewBox="0 0 880 560" role="img" aria-labelledby="dgTitle dgDesc">
+              <title id="dgTitle">Titan platform architecture</title>
+              <desc id="dgDesc">Four clients call the API layer. Requests are resolved to a tenant and country, then handled by domain modules, which use the payment strategy, the ERP queue, map providers and messaging. Data lives in MySQL and Redis.</desc>
+              <defs>
+                <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" class="d-arrowhead"/></marker>
+              </defs>
+              <!-- Layer labels -->
+              <g class="d-layer">
+                <text x="0" y="48">Clients</text>
+                <text x="0" y="138">API</text>
+                <text x="0" y="228">Tenancy</text>
+                <text x="0" y="318">Domain</text>
+                <text x="0" y="418">Integrations</text>
+                <text x="0" y="518">Data</text>
+              </g>
+              <!-- Clients -->
+              <g class="d-box">
+                <rect x="110" y="20" width="170" height="50" rx="8"/><text x="195" y="50">Web storefronts</text>
+                <rect x="300" y="20" width="170" height="50" rx="8"/><text x="385" y="50">Mobile app</text>
+                <rect x="490" y="20" width="170" height="50" rx="8"/><text x="575" y="50">Delivery-driver app</text>
+                <rect x="680" y="20" width="190" height="50" rx="8"/><text x="775" y="44">Filament admin</text><text x="775" y="60" class="d-sub">80+ resources</text>
+              </g>
+              <!-- API -->
+              <g class="d-box d-strong">
+                <rect x="110" y="110" width="760" height="50" rx="8"/>
+                <text x="490" y="133">REST APIs · Admin API with OpenAPI docs</text>
+                <text x="490" y="150" class="d-sub">Redis response caching with warming · Sanctum / Passport auth</text>
+              </g>
+              <!-- Tenancy -->
+              <g class="d-box d-accent">
+                <rect x="110" y="200" width="760" height="50" rx="8"/>
+                <text x="490" y="223">Tenant + country resolution</text>
+                <text x="490" y="240" class="d-sub">per-tenant modules · country-scoped catalog, pricing &amp; payments · RBAC + audit log</text>
+              </g>
+              <!-- Domain -->
+              <g class="d-box">
+                <rect x="110" y="290" width="175" height="56" rx="8"/><text x="197" y="314">Checkout &amp; orders</text><text x="197" y="332" class="d-sub">locking · stock reservation</text>
+                <rect x="305" y="290" width="175" height="56" rx="8"/><text x="392" y="314">Loyalty &amp; growth</text><text x="392" y="332" class="d-sub">points · tiers · coupons</text>
+                <rect x="500" y="290" width="175" height="56" rx="8"/><text x="587" y="314">Geo &amp; delivery</text><text x="587" y="332" class="d-sub">slots · zones · fees</text>
+                <rect x="695" y="290" width="175" height="56" rx="8"/><text x="782" y="314">Identity</text><text x="782" y="332" class="d-sub">OTP · Google · Apple</text>
+              </g>
+              <!-- Integrations -->
+              <g class="d-box">
+                <rect x="110" y="388" width="175" height="60" rx="8"/><text x="197" y="413">Payment strategy</text><text x="197" y="432" class="d-sub">7 gateways · 11 methods</text>
+                <rect x="305" y="388" width="175" height="60" rx="8"/><text x="392" y="413">ERP sync queue</text><text x="392" y="432" class="d-sub">TIT · MS Dynamics</text>
+                <rect x="500" y="388" width="175" height="60" rx="8"/><text x="587" y="413">Map providers</text><text x="587" y="432" class="d-sub">Geoapify · OSM · Google</text>
+                <rect x="695" y="388" width="175" height="60" rx="8"/><text x="782" y="413">Messaging</text><text x="782" y="432" class="d-sub">Twilio · WhatsApp · FCM</text>
+              </g>
+              <!-- Data -->
+              <g class="d-box d-strong">
+                <rect x="110" y="490" width="370" height="50" rx="8"/><text x="295" y="513">MySQL</text><text x="295" y="530" class="d-sub">relational + spatial queries</text>
+                <rect x="500" y="490" width="370" height="50" rx="8"/><text x="685" y="513">Redis</text><text x="685" y="530" class="d-sub">cache · queues · jobs</text>
+              </g>
+              <!-- Arrows -->
+              <g class="d-arrow">
+                <line x1="195" y1="70" x2="195" y2="106" marker-end="url(#ah)"/>
+                <line x1="385" y1="70" x2="385" y2="106" marker-end="url(#ah)"/>
+                <line x1="575" y1="70" x2="575" y2="106" marker-end="url(#ah)"/>
+                <line x1="775" y1="70" x2="775" y2="106" marker-end="url(#ah)"/>
+                <line x1="490" y1="160" x2="490" y2="196" marker-end="url(#ah)"/>
+                <line x1="197" y1="250" x2="197" y2="286" marker-end="url(#ah)"/>
+                <line x1="392" y1="250" x2="392" y2="286" marker-end="url(#ah)"/>
+                <line x1="587" y1="250" x2="587" y2="286" marker-end="url(#ah)"/>
+                <line x1="782" y1="250" x2="782" y2="286" marker-end="url(#ah)"/>
+                <line x1="197" y1="346" x2="197" y2="384" marker-end="url(#ah)"/>
+                <line x1="392" y1="346" x2="392" y2="384" marker-end="url(#ah)"/>
+                <line x1="587" y1="346" x2="587" y2="384" marker-end="url(#ah)"/>
+                <line x1="782" y1="346" x2="782" y2="384" marker-end="url(#ah)"/>
+                <line x1="295" y1="448" x2="295" y2="486" marker-end="url(#ah)"/>
+                <line x1="685" y1="448" x2="685" y2="486" marker-end="url(#ah)"/>
+              </g>
+            </svg>
+          </div>
+          <figcaption>Simplified. The brands on Titan include Sally Helmy, Salé Sucré, Koueider, 9 Crimes Clothing, ASN, SmartLight, AbuAuf, Axton and Jaad.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Live work -->
+      <section id="work" class="block">
+        <h2 class="label">Live work</h2>
+        <p class="intro reveal">These are in production right now. Click any of them to visit the live site.</p>
+
+        <div class="work">
+          <a class="case reveal" href="https://www.abuauf.com/en" target="_blank" rel="noopener">
+            <img src="assets/img/projects/abuauf.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>AbuAuf <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Coffee, nuts &amp; snacks · on Titan</p>
+              <p><b>Challenge:</b> a national brand with branches, export and multiple countries that needs orders to land in its ERP.</p>
+              <p><b>What I built:</b> country-scoped catalog and pricing, nearest-branch delivery, queued ERP order sync and the AbuAuf Dynamic Links partner API.</p>
+              <ul class="stack"><li>Laravel</li><li>MySQL spatial</li><li>Queues</li><li>ERP</li></ul>
+            </div>
+          </a>
+
+          <a class="case reveal" href="https://www.sallyhelmy.com/" target="_blank" rel="noopener">
+            <img src="assets/img/projects/sallyhelmy.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>Sally Helmy <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Flowers &amp; gifting · on Titan</p>
+              <p><b>Challenge:</b> gifts have to arrive on time. Delivery depends on the branch, the area and the hour.</p>
+              <p><b>What I built:</b> delivery time slots from branch hours, gift orders, zone-based fees, loyalty points and online payments.</p>
+              <ul class="stack"><li>Laravel</li><li>Filament</li><li>Geo</li><li>Payments</li></ul>
+            </div>
+          </a>
+
+          <a class="case reveal" href="https://www.salesucre.com/" target="_blank" rel="noopener">
+            <img src="assets/img/projects/salesucre.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>Salé Sucré <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Patisserie · on Titan</p>
+              <p><b>Challenge:</b> perishable products, seasonal peaks and delivery by area.</p>
+              <p><b>What I built:</b> area-based delivery, flash sales, bundles, coupons and vouchers, stock reservation and several online payment methods.</p>
+              <ul class="stack"><li>Laravel</li><li>Redis</li><li>Payments</li></ul>
+            </div>
+          </a>
+
+          <a class="case reveal" href="https://www.smartlighteg.com/" target="_blank" rel="noopener">
+            <img src="assets/img/projects/smartlight.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>SmartLight <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">LED lighting retail · on Titan</p>
+              <p><b>Challenge:</b> a large catalog sold through time-boxed campaigns, in Arabic and English.</p>
+              <p><b>What I built:</b> the commerce backend for bilingual catalog, countdown flash sales, bundles and campaigns, all run from the Titan admin.</p>
+              <ul class="stack"><li>Laravel</li><li>Filament</li><li>Campaigns</li></ul>
+            </div>
+          </a>
+
+          <a class="case reveal" href="https://www.ecral.com/" target="_blank" rel="noopener">
+            <img src="assets/img/projects/ecral.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>Ecral <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Car rental &amp; limousine booking</p>
+              <p><b>Challenge:</b> bookings change and get cancelled, and money has to go back correctly every time.</p>
+              <p><b>What I built:</b> the booking backend with card payments, automatic refunds and InstaPay / bank-transfer refund flows.</p>
+              <ul class="stack"><li>Laravel</li><li>Payments</li><li>Refunds</li></ul>
+            </div>
+          </a>
+
+          <a class="case reveal" href="https://www.rihlati.com/en" target="_blank" rel="noopener">
+            <img src="assets/img/projects/rihlati.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>Rihlati <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Umrah packages</p>
+              <p><b>Challenge:</b> the operations team needs to manage packages and content without a developer.</p>
+              <p><b>What I built:</b> a Laravel 12 + Filament 3 admin panel and a modular CMS back end.</p>
+              <ul class="stack"><li>Laravel 12</li><li>Filament 3</li><li>CMS</li></ul>
+            </div>
+          </a>
+
+          <a class="case reveal" href="https://www.exception-group.com/" target="_blank" rel="noopener">
+            <img src="assets/img/projects/exception.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>Exception Group <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Patisserie chain · Egypt &amp; Saudi Arabia</p>
+              <p><b>Challenge:</b> one brand selling in two countries, Arabic-first, with branch pickup and custom cake orders.</p>
+              <p><b>What I built:</b> backend work on the storefront: per-country stores, branch selection and ordering.</p>
+              <ul class="stack"><li>Laravel</li><li>Multi-country</li><li>RTL</li></ul>
+            </div>
+          </a>
         </div>
-      </div>
+      </section>
 
-      <div class="duo">
-        <div class="panel reveal spot">
-          <p class="kicker">Payment Gateway Suite</p>
-          <h3>7 gateways · 11 payment methods</h3>
-          <p class="muted">Built on the Strategy pattern, configurable per tenant, country and city. Idempotent callbacks, full &amp; partial refunds, transaction log UI, multi-currency.</p>
-          <div class="pay-chips">
-            <span>MPGS 3DS2</span><span>Stripe</span><span>Apple Pay</span><span>Paymob</span><span>Geidea</span><span>N-Genius</span><span>Amazon PS</span><span>Cash / Card on delivery</span><span>Wallet</span>
-          </div>
+      <!-- Experience -->
+      <section id="experience" class="block">
+        <h2 class="label">Experience</h2>
+        <ol class="jobs">
+          <li class="job reveal">
+            <p class="when">Jun 2024 — Nov 2026</p>
+            <div>
+              <h3>Backend Team Leader &amp; Senior PHP Developer · <span>MitchDesigns</span></h3>
+              <p>I lead a cross-functional team of backend and frontend developers and QA testers, delivering for 15+ brands. I set the architecture, review the code and own MySQL design and DevOps: per-client CI/CD on GitHub Actions, Docker, Nginx/PHP-FPM, Cloudflare and Hetzner. I also introduced AI coding agents into how the team works, with human review on everything that ships.</p>
+              <ul class="stack"><li>Team leadership</li><li>Laravel 11</li><li>Filament 3</li><li>MySQL</li><li>Redis</li><li>Docker</li><li>GitHub Actions</li></ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="when">Oct 2023 — Jun 2024</p>
+            <div>
+              <h3>Senior PHP Developer · <span>MitchDesigns</span></h3>
+              <p>I built web applications and WooCommerce stores for brands and institutions, including El Gouna (Orascom Development), and managed the MySQL databases and Linux servers behind them.</p>
+              <ul class="stack"><li>PHP</li><li>Laravel</li><li>WordPress</li><li>Linux</li></ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="when">Jun 2021 — Oct 2023</p>
+            <div>
+              <h3>Laravel Developer &amp; Front-End Developer · <span>Etolv</span></h3>
+              <p>I built web applications and ERP systems for manufacturing plants and tourism companies in an Agile team. I also worked part-time on Angular front ends connected to our REST APIs.</p>
+              <ul class="stack"><li>Laravel</li><li>ERP</li><li>Angular</li><li>REST</li></ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <p class="when">2016 — 2021</p>
+            <div>
+              <h3>B.Sc. Computers &amp; Artificial Intelligence · <span>Helwan University</span></h3>
+              <p>My graduation project was <b>SUM IT</b>, an NLP model that summarizes documents and books to help researchers write papers faster. Later I completed Udacity's Full-Stack (Advanced), Back-End (Professional) and Front-End nanodegrees.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="toolbox reveal">
+          <h3>What I work with</h3>
+          <dl>
+            <div><dt>Core</dt><dd>PHP, Laravel, Filament, Livewire, MySQL, Redis, REST, OpenAPI</dd></div>
+            <div><dt>Payments</dt><dd>MPGS (3DS2, Hosted Session/Checkout, tokenization), Stripe, Apple Pay, Paymob, Geidea, N-Genius, APS</dd></div>
+            <div><dt>Infrastructure</dt><dd>Docker, GitHub Actions, Nginx, PHP-FPM, Ubuntu, Cloudflare, Hetzner</dd></div>
+            <div><dt>Security</dt><dd>Sanctum, Passport, OAuth, JWT, OTP / passwordless, Spatie RBAC, audit logging</dd></div>
+            <div><dt>AI</dt><dd>OpenAI API (content, images, SEO), LLM integration, Claude Code</dd></div>
+            <div><dt>Also</dt><dd>Python, TypeScript, Next.js, React, Twilio, WhatsApp API, FCM</dd></div>
+          </dl>
         </div>
-        <div class="panel reveal spot">
-          <p class="kicker">AI Features</p>
-          <h3>OpenAI inside the product</h3>
-          <p class="muted">AI content generation, image processing &amp; generation, AI-powered SEO and AI features for the delivery mobile app. Plus <strong>SUM IT</strong>, my graduation project: an NLP model that summarises books &amp; papers for researchers.</p>
-          <div class="code">
-            <span class="c-k">$product</span>-&gt;<span class="c-f">generateSeo</span>(<span class="c-s">'ar'</span>, <span class="c-s">'en'</span>);<br>
-            <span class="c-c">// ✓ meta, alt text &amp; copy, reviewed by humans</span>
-          </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="block">
+        <h2 class="label">Contact</h2>
+        <div class="contact reveal">
+          <p class="big">If you're building something that has to hold up under real traffic and real money, I'd like to hear about it.</p>
+          <p>I'm open to Software Engineer, Backend Engineer and AI Engineer roles. Email is the quickest way to reach me, and I reply.</p>
+          <p><a class="mail" href="mailto:nadermohamed.19980@gmail.com">nadermohamed.19980@gmail.com</a></p>
+          <p class="links"><a href="https://www.linkedin.com/in/nader-mohamed-54393b191" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="https://github.com/nadermohamed98" target="_blank" rel="noopener">GitHub ↗</a> <a href="assets/Nader_Mohamed_CV_2026.pdf" download>CV (PDF) ↓</a></p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Experience -->
-    <section class="container section" id="experience">
-      <div class="section-head">
-        <p class="kicker reveal">04 — Experience</p>
-        <h2 class="reveal">Where I've <em class="serif">shipped</em>.</h2>
-      </div>
-      <ol class="timeline">
-        <li class="reveal">
-          <div class="t-date">Jun 2024 — Nov 2026</div>
-          <div class="t-card spot">
-            <h3>Backend Team Leader &amp; Senior PHP Developer</h3>
-            <p class="t-co">MitchDesigns · Cairo</p>
-            <ul>
-              <li>Led a cross-functional team of backend, frontend and QA delivering platforms for 15+ brands.</li>
-              <li>Core contributor to Titan, authoring ~50% of 6,000+ commits.</li>
-              <li>Re-engineered MPGS 3DS2 into a browser-based flow with status polling, fixing live card-authentication failures; wrote technical reports for partner banks.</li>
-              <li>Integrated ERP systems (TIT, Microsoft Dynamics) through fault-tolerant queued order sync.</li>
-              <li>Owned MySQL design &amp; DevOps: per-client CI/CD (GitHub Actions), Docker, Nginx/PHP-FPM, Cloudflare, Hetzner.</li>
-              <li>Introduced AI coding agents (Claude Code, AI-native IDEs) into the team workflow, always with human review.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="t-date">Oct 2023 — Jun 2024</div>
-          <div class="t-card spot">
-            <h3>Senior PHP Developer</h3>
-            <p class="t-co">MitchDesigns · Cairo</p>
-            <ul>
-              <li>Built web applications and WooCommerce stores for brands and institutions, including El Gouna (Orascom Development).</li>
-              <li>Scalable, secure PHP &amp; Laravel using OOP, design patterns and SOLID; managed MySQL, Git and Linux servers with SSL.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="t-date">Jun 2021 — Oct 2023</div>
-          <div class="t-card spot">
-            <h3>Laravel Developer (Back-End) &amp; Front-End Developer</h3>
-            <p class="t-co">Etolv · Cairo</p>
-            <ul>
-              <li>Built web applications and ERP systems with Laravel for manufacturing plants and tourism companies in an Agile team.</li>
-              <li>Developed Angular, HTML5, CSS3 and JavaScript front ends integrated with REST APIs.</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
-    </section>
+      <footer class="footer">
+        <p>Written and built by me in plain HTML and CSS. Hosted on GitHub Pages. © <span id="year">2026</span> Nader Mohamed.</p>
+      </footer>
+    </main>
+  </div>
 
-    <!-- Skills -->
-    <section class="container section" id="skills">
-      <div class="section-head">
-        <p class="kicker reveal">05 — Toolbox</p>
-        <h2 class="reveal">The <em class="serif">stack</em> I work with.</h2>
-      </div>
-      <div class="skills">
-        <div class="skill-group reveal spot"><h4>Languages</h4><div class="chips"><span>PHP</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>React</span><span>SQL</span></div></div>
-        <div class="skill-group reveal spot"><h4>Frameworks</h4><div class="chips"><span>Laravel</span><span>Filament 3</span><span>Livewire</span><span>Next.js</span><span>WordPress</span></div></div>
-        <div class="skill-group reveal spot"><h4>Backend &amp; APIs</h4><div class="chips"><span>REST</span><span>OpenAPI</span><span>Webhooks</span><span>Queues</span><span>Multi-tenancy</span><span>FCM</span><span>Twilio</span><span>WhatsApp API</span><span>GIS</span></div></div>
-        <div class="skill-group reveal spot"><h4>AI</h4><div class="chips"><span>OpenAI API</span><span>LLM integration</span><span>Prompt engineering</span><span>Claude Code</span><span>NLP</span></div></div>
-        <div class="skill-group reveal spot"><h4>Data</h4><div class="chips"><span>MySQL</span><span>Spatial queries</span><span>Redis</span><span>Migrations</span><span>Optimization</span></div></div>
-        <div class="skill-group reveal spot"><h4>Security</h4><div class="chips"><span>JWT</span><span>OAuth</span><span>Passport</span><span>Sanctum</span><span>Socialite</span><span>OTP</span><span>Spatie RBAC</span></div></div>
-        <div class="skill-group reveal spot"><h4>DevOps &amp; Cloud</h4><div class="chips"><span>Docker</span><span>GitHub Actions</span><span>Nginx</span><span>PHP-FPM</span><span>Ubuntu</span><span>Cloudflare</span><span>Hetzner</span><span>CloudPanel</span></div></div>
-        <div class="skill-group reveal spot"><h4>Practices</h4><div class="chips"><span>SOLID</span><span>Design patterns</span><span>PHPUnit</span><span>Xdebug</span><span>Git</span><span>Agile / Scrum</span><span>Jira</span></div></div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="container section" id="contact">
-      <div class="contact reveal">
-        <p class="kicker">06 — Contact</p>
-        <h2>Let's build something <em class="serif">that lasts</em>.</h2>
-        <p class="muted">Open to Software Engineer, Backend Engineer and AI Engineer roles. The fastest way to reach me is email.</p>
-        <a class="mail" href="mailto:nadermohamed.19980@gmail.com">nadermohamed.19980@gmail.com</a>
-        <div class="cta center">
-          <a href="https://www.linkedin.com/in/nader-mohamed-54393b191" target="_blank" rel="noopener" class="btn btn-glow">LinkedIn ↗</a>
-          <a href="https://github.com/nadermohamed98" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
-          <a href="assets/Nader_Mohamed_CV_2026.pdf" class="btn btn-ghost" download>CV ↓</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="container footer">
-    <span>© <span id="year">2026</span> Nader Mohamed</span>
-    <span class="muted">Hand-built with HTML &amp; CSS · Hosted on GitHub Pages</span>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>
