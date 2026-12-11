@@ -107,7 +107,7 @@ strong, b { color: var(--ink); font-weight: 600; }
 .prose .lede { font-family: var(--f-serif); font-size: 1.6rem; line-height: 1.4; color: var(--ink); letter-spacing: -0.01em; }
 .prose .lede strong { font-weight: 500; color: var(--accent); }
 .numbers {
-  display: grid; grid-template-columns: repeat(4, 1fr); margin: 40px 0 0;
+  display: grid; grid-template-columns: repeat(5, 1fr); margin: 40px 0 0;
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
 }
 .numbers div { padding: 22px 18px; border-left: 1px solid var(--line); display: flex; flex-direction: column-reverse; justify-content: flex-end; }
@@ -236,7 +236,7 @@ strong, b { color: var(--ink); font-weight: 600; }
   .side-foot { margin-top: 24px; }
   .main { padding-top: 48px; }
   .numbers { grid-template-columns: 1fr 1fr; }
-  .numbers div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .numbers div:nth-child(odd) { border-left: 0; padding-left: 0; }
   .numbers div:nth-child(n+3) { border-top: 1px solid var(--line); }
   .principles { grid-template-columns: 1fr; }
   .case { grid-template-columns: 1fr; gap: 14px; padding: 16px 0; }
@@ -262,3 +262,57 @@ strong, b { color: var(--ink); font-weight: 600; }
   .js .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Industries: reuse the principles grid, tag sits above the title */
+.sectors .num { letter-spacing: .08em; text-transform: uppercase; }
+.sectors .stack { margin-top: 14px; }
+
+/* CV buttons + popup viewer */
+.cv-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn-solid { background: var(--accent); color: var(--bg); }
+.btn-solid:hover { background: transparent; color: var(--accent); }
+.cv-modal {
+  width: min(960px, 94vw); height: 92vh; max-height: 92vh; padding: 0;
+  border: 1px solid var(--line-strong); border-radius: 12px;
+  background: var(--surface-2); color: var(--ink);
+  display: none; flex-direction: column; overflow: hidden;
+}
+.cv-modal[open] { display: flex; animation: cv-in .25s var(--ease); }
+.cv-modal::backdrop { background: rgba(10, 3, 4, .72); backdrop-filter: blur(3px); }
+.cv-modal-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.cv-modal-bar h2 { font-family: var(--f-serif); font-weight: 500; font-size: 1.1rem; margin: 0; }
+.cv-modal-actions { display: flex; align-items: center; gap: 8px; }
+.cv-modal-actions .btn { padding: 6px 12px; font-size: .82rem; }
+.cv-close { background: none; border: 0; color: var(--muted); font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 0 4px; }
+.cv-close:hover, .cv-close:focus-visible { color: var(--ink); }
+.cv-modal iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+body.cv-lock { overflow: hidden; }
+@keyframes cv-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .cv-modal[open] { animation: none; } }
+
+/* Career highlights */
+.highlights { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 12px; counter-reset: hl; }
+.hl {
+  position: relative; padding: 20px 24px 18px 64px; border-radius: 10px;
+  background: var(--surface-2); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+  counter-increment: hl; transition: background .3s, border-color .3s;
+}
+.hl:hover { background: var(--surface); border-color: var(--line-strong); border-left-color: var(--accent); }
+.hl::before {
+  content: counter(hl, decimal-leading-zero); position: absolute; left: 22px; top: 21px;
+  font-family: var(--f-mono); font-size: .8rem; color: var(--accent);
+}
+.hl-tag { display: block; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.hl p { margin: 0; color: var(--muted); }
+.hl strong { color: var(--ink); font-weight: 600; }
+.hl a { color: inherit; text-decoration: underline; text-decoration-color: rgba(212, 175, 118, .5); text-underline-offset: 3px; }
+
+/* Flagship marker */
+.flag-tag {
+  display: inline-block; vertical-align: middle; font-family: var(--f-sans); font-size: .66rem; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--bg); background: var(--accent);
+  padding: 2px 7px; border-radius: 4px; line-height: 1.5;
+}
+.label .flag-tag { margin-left: 4px; }
+.case-flag { background: var(--surface-2); border-color: var(--line); border-left: 3px solid var(--accent); }
+@media (max-width: 560px) { .hl { padding-left: 22px; padding-top: 40px; } .hl::before { top: 16px; } }

@@ -53,3 +53,28 @@ const navIO = new IntersectionObserver(entries => {
   });
 }, { rootMargin: '-35% 0px -60% 0px' });
 document.querySelectorAll('main section[id]').forEach(s => navIO.observe(s));
+
+// CV popup. Phones and browsers without <dialog> or an inline PDF viewer
+// keep the plain link, which opens the PDF in a new tab.
+const cvModal = document.getElementById('cv-modal');
+const canInlinePdf = navigator.pdfViewerEnabled !== false && matchMedia('(min-width: 700px)').matches;
+if (cvModal && typeof cvModal.showModal === 'function' && canInlinePdf) {
+  const frame = cvModal.querySelector('iframe');
+  let opener = null;
+  document.querySelectorAll('[data-cv-view]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      opener = a;
+      if (!frame.src) frame.src = a.getAttribute('href') + '#view=FitH';
+      cvModal.showModal();
+      document.body.classList.add('cv-lock');
+    });
+  });
+  cvModal.querySelector('.cv-close').addEventListener('click', () => cvModal.close());
+  // Click on the backdrop closes it
+  cvModal.addEventListener('click', e => { if (e.target === cvModal) cvModal.close(); });
+  cvModal.addEventListener('close', () => {
+    document.body.classList.remove('cv-lock');
+    if (opener) opener.focus();
+  });
+}

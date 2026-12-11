@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nader Mohamed: Backend Team Lead &amp; Software Engineer</title>
-  <meta name="description" content="I'm Nader, a backend team lead in Cairo. I design and run the systems behind e-commerce brands: multi-tenant platforms, payment gateways, ERP integrations and AI features.">
+  <meta name="description" content="I'm Nader, a backend team lead in Cairo. I build backends for e-commerce, fintech and payments, travel, mobility and corporate clients: multi-tenant platforms, payment gateways, booking engines, ERP integrations and AI features.">
   <!-- Site base URL: change here if you move to a custom domain -->
   <link rel="canonical" href="https://nadermohamed98.github.io/portofolio-/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nadermohamed98.github.io/portofolio-/">
   <meta property="og:title" content="Nader Mohamed: Backend Team Lead">
-  <meta property="og:description" content="I design and run the systems behind e-commerce brands: one codebase for 9+ brands, 7 payment gateways, ERP sync and AI features.">
+  <meta property="og:description" content="Backends for e-commerce, fintech, travel and mobility: one codebase for 9+ brands, 7 payment gateways, booking engines, ERP sync and AI features.">
   <meta property="og:image" content="https://nadermohamed98.github.io/portofolio-/assets/img/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -28,14 +28,14 @@
     "email": "mailto:nadermohamed.19980@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Helwan University" },
-    "knowsAbout": ["Laravel", "PHP", "Multi-tenant architecture", "Payment gateway integration", "ERP integration", "MySQL", "Redis", "DevOps", "OpenAI API"],
+    "knowsAbout": ["Laravel", "PHP", "Multi-tenant architecture", "Payment gateway integration", "Fintech", "Booking systems", "ERP integration", "WordPress", "WooCommerce", "Headless WooCommerce", "MySQL", "Redis", "RabbitMQ", "DevOps", "OpenAI API"],
     "sameAs": ["https://github.com/nadermohamed98", "https://www.linkedin.com/in/nader-mohamed-54393b191"]
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
   <script>
     document.documentElement.classList.add('js');
     // Safety net: if main.js never runs, show everything.
@@ -58,16 +58,21 @@
 
         <nav class="index" aria-label="Sections">
           <a href="#about"><span class="ln"></span>About</a>
+          <a href="#highlights"><span class="ln"></span>Highlights</a>
           <a href="#principles"><span class="ln"></span>How I work</a>
           <a href="#decisions"><span class="ln"></span>Decisions</a>
           <a href="#titan"><span class="ln"></span>Titan</a>
+          <a href="#industries"><span class="ln"></span>Industries</a>
           <a href="#work"><span class="ln"></span>Live work</a>
           <a href="#experience"><span class="ln"></span>Experience</a>
           <a href="#contact"><span class="ln"></span>Contact</a>
         </nav>
 
         <div class="side-foot">
-          <a class="btn" href="assets/Nader_Mohamed_CV_2026.pdf" download>Download CV</a>
+          <div class="cv-btns">
+            <a class="btn btn-solid" href="assets/Nader_Mohamed_CV_2026.pdf" target="_blank" rel="noopener" data-cv-view>View CV</a>
+            <a class="btn" href="assets/Nader_Mohamed_CV_2026.pdf" download>Download CV</a>
+          </div>
           <div class="icons">
             <a href="https://github.com/nadermohamed98" target="_blank" rel="noopener" aria-label="GitHub">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
@@ -93,14 +98,44 @@
         <div class="prose reveal">
           <p class="lede">I've spent the last five years building backends that take real orders and real money, for brands like <strong>AbuAuf</strong>, <strong>Salé Sucré</strong>, <strong>Sally Helmy</strong> and <strong>El Gouna</strong>.</p>
           <p>Today I lead the backend team at <strong>MitchDesigns</strong> in Cairo: backend and frontend developers and QA, shipping for 15+ brands. Most of my time goes into <strong>Titan</strong>, the multi-tenant commerce platform we built so that nine brands could run on one codebase instead of nine. I wrote roughly half of its 6,000+ commits.</p>
+          <p>Beyond commerce, I've built booking engines for car rental, Umrah travel and short-term rentals, payment and refund flows for fintech-grade money movement, and corporate sites for regional companies.</p>
           <p>I care about the parts customers never see: checkout that doesn't double-charge, an order that reaches the ERP even when the ERP is down, a deploy pipeline per client so nobody is afraid of Friday. I studied Computers &amp; Artificial Intelligence at Helwan University, and I still enjoy putting AI to work where it actually helps, in the product and in how my team builds.</p>
         </div>
         <dl class="numbers reveal">
           <div><dt>Years building backends</dt><dd><span class="count" data-to="5">5</span>+</dd></div>
           <div><dt>Brands on one codebase</dt><dd><span class="count" data-to="9">9</span>+</dd></div>
           <div><dt>Payment gateways integrated</dt><dd><span class="count" data-to="7">7</span></dd></div>
+          <div><dt>Industries shipped for</dt><dd><span class="count" data-to="6">6</span></dd></div>
           <div><dt>Commits on Titan, ~half mine</dt><dd><span class="count" data-to="6000">6,000</span>+</dd></div>
         </dl>
+      </section>
+
+      <!-- Highlights -->
+      <section id="highlights" class="block">
+        <h2 class="label">Career highlights</h2>
+        <p class="intro reveal">Short on time? These five are the work I'd want you to know about.</p>
+        <ol class="highlights">
+          <li class="hl reveal">
+            <span class="hl-tag">Platform architecture</span>
+            <p>Core contributor to <a href="#titan"><strong>Titan</strong></a>, one multi-tenant, multi-country Laravel codebase running <strong>9+ brands</strong>. I wrote <strong>about half of its 6,000+ commits</strong>, so a fix or feature built once reaches every brand.</p>
+          </li>
+          <li class="hl reveal">
+            <span class="hl-tag">Payments in production</span>
+            <p>A Strategy-pattern payment layer with <strong>7 gateways and 11 payment methods</strong>. I <strong>fixed live MPGS 3-D Secure failures</strong> by re-engineering authentication, and wrote the technical reports for partner banks.</p>
+          </li>
+          <li class="hl reveal">
+            <span class="hl-tag">Booking platforms, end to end</span>
+            <p>Main backend developer of <strong>Ecral</strong> (car rental &amp; limousine, <strong>~57%</strong> of 2,700+ commits) and <strong>Rihlati</strong> (Umrah travel, <strong>~49%</strong> of 2,300+ commits): pricing, payments, refunds, KYC and inventory locking.</p>
+          </li>
+          <li class="hl reveal">
+            <span class="hl-tag">Integrations that fail safely</span>
+            <p>Queued, retried order sync to <strong>TIT, Microsoft Dynamics and Retail Hub ERPs</strong> and the <strong>Hostaway PMS</strong>, so stores keep selling when a third party is down.</p>
+          </li>
+          <li class="hl reveal">
+            <span class="hl-tag">Leadership &amp; delivery</span>
+            <p>I lead a backend, frontend and QA team shipping for <strong>15+ brands in 6 industries</strong>. I own architecture, code review and <strong>per-client CI/CD</strong>, and brought <strong>AI coding agents</strong> into the workflow with human review.</p>
+          </li>
+        </ol>
       </section>
 
       <!-- Principles -->
@@ -177,6 +212,16 @@
           </details>
 
           <details class="decision reveal">
+            <summary><span class="d-tag">WordPress</span><h3>Headless WooCommerce before a rewrite</h3><span class="chev" aria-hidden="true"></span></summary>
+            <dl>
+              <dt>Context</dt><dd>AbuAuf ran on WooCommerce but wanted a Next.js storefront and a mobile app, with orders reaching its Retail Hub ERP and stock that differs by country.</dd>
+              <dt>Decision</dt><dd>Keep WooCommerce as the engine and put a custom REST API in front of it (90+ routes, JWT auth): catalog, offers, checkout, account, wallet and points, with WooCommerce hooks for ERP sync, feeds and affiliate tracking.</dd>
+              <dt>Trade-off</dt><dd>WordPress wasn't designed as an API backend, so every endpoint needs care with queries, caching and validation that a framework would give for free.</dd>
+              <dt>Outcome</dt><dd>The brand got its new storefront without a risky rewrite. When it later moved to Titan, the WooCommerce importers we wrote carried over its products, coupons and content.</dd>
+            </dl>
+          </details>
+
+          <details class="decision reveal">
             <summary><span class="d-tag">Geo</span><h3>Swappable maps and spatial branch matching</h3><span class="chev" aria-hidden="true"></span></summary>
             <dl>
               <dt>Context</dt><dd>Delivery depends on the nearest branch and its hours, and fees depend on district, distance or tier. Map providers differ in cost and coverage.</dd>
@@ -190,7 +235,7 @@
 
       <!-- Titan diagram -->
       <section id="titan" class="block">
-        <h2 class="label">Titan, at a glance</h2>
+        <h2 class="label">Titan, at a glance <span class="flag-tag">Flagship</span></h2>
         <p class="intro reveal">A headless, multi-tenant, multi-country commerce platform. Laravel 11, Filament 3, Livewire, MySQL and Redis, from August 2024 to today.</p>
         <figure class="diagram reveal">
           <div class="diagram-scroll" tabindex="0" role="region" aria-label="Titan architecture diagram, scrollable">
@@ -271,10 +316,54 @@
         </figure>
       </section>
 
+      <!-- Industries -->
+      <section id="industries" class="block">
+        <h2 class="label">Industries</h2>
+        <p class="intro reveal">Titan is most of my week, but not all of it. These are the kinds of businesses I've built for, and what the backend had to do in each.</p>
+        <div class="principles sectors">
+          <article class="principle reveal">
+            <span class="num">E-commerce &amp; retail</span>
+            <h3>Bakeries, flowers, fashion, lighting</h3>
+            <p>Titan's nine brands, plus WordPress and WooCommerce stores for AbuAuf, Sally Helmy, Lychee and Exception Group. Custom themes, checkout hooks, branch stock, delivery slots and payment gateways, and for AbuAuf a headless API for a Next.js storefront with Retail Hub ERP sync.</p>
+            <ul class="stack"><li>Laravel</li><li>WordPress</li><li>WooCommerce</li><li>ERP</li></ul>
+          </article>
+          <article class="principle reveal">
+            <span class="num">Fintech &amp; payments</span>
+            <h3>Moving money safely</h3>
+            <p>Seven gateways, wallets, loyalty points, multi-currency MPGS and APS, and refund engines that handle cancellations, partial refunds and overpayments. I also supported CI Capital's investment-research platform, and built a personal finance tracker with live gold prices and zakat.</p>
+            <ul class="stack"><li>MPGS 3DS2</li><li>APS</li><li>Wallets</li><li>Refunds</li></ul>
+          </article>
+          <article class="principle reveal">
+            <span class="num">Travel &amp; hospitality</span>
+            <h3>Rihlati and Kemetland</h3>
+            <p>An Umrah platform with packages, trips that lock when sold out, traveller document checks, membership tiers and realtime updates. A short-term rental and property-investment platform synced with the Hostaway PMS, with 3-D Secure pay-by-link in USD and EGP.</p>
+            <ul class="stack"><li>Booking</li><li>Hostaway API</li><li>Reverb</li><li>RabbitMQ</li></ul>
+          </article>
+          <article class="principle reveal">
+            <span class="num">Mobility &amp; logistics</span>
+            <h3>Ecral and Titan delivery</h3>
+            <p>Car rental and limousine bookings with airport pickups, distance-based pricing from Google Maps, customer KYC documents, fleet maintenance and automatic refunds when a trip changes. On Titan, the backend for the multi-tenant delivery-driver app.</p>
+            <ul class="stack"><li>Google Distance</li><li>KYC</li><li>Queues</li></ul>
+          </article>
+          <article class="principle reveal">
+            <span class="num">Corporate &amp; institutional</span>
+            <h3>Sites companies stand behind</h3>
+            <p>WordPress builds for El Gouna (Orascom Development), Compass Qatar and other regional companies: custom themes, GDPR cookie consent, forms, SEO and GitHub Actions deploys.</p>
+            <ul class="stack"><li>WordPress</li><li>GDPR</li><li>CI/CD</li></ul>
+          </article>
+          <article class="principle reveal">
+            <span class="num">Healthcare &amp; SaaS · side projects</span>
+            <h3>Things I build on my own time</h3>
+            <p>Reaya, a clinic system with a live patient queue, SMS at every step and medicine alternatives from the U.S. NLM RxNorm API. A multi-tenant SaaS with subscription plans and a POS. And Gold Digger, a personal finance tracker with live gold prices and a zakat calculator.</p>
+            <ul class="stack"><li>Laravel 12</li><li>Filament 3</li><li>Multi-tenant</li></ul>
+          </article>
+        </div>
+      </section>
+
       <!-- Live work -->
       <section id="work" class="block">
         <h2 class="label">Live work</h2>
-        <p class="intro reveal">These are in production right now. Click any of them to visit the live site.</p>
+        <p class="intro reveal">These are in production right now, ordered by impact. <span class="flag-tag">Flagship</span> marks backends I designed and owned most of. Click any of them to visit the live site.</p>
 
         <div class="work">
           <a class="case reveal" href="https://www.abuauf.com/en" target="_blank" rel="noopener">
@@ -285,6 +374,28 @@
               <p><b>Challenge:</b> a national brand with branches, export and multiple countries that needs orders to land in its ERP.</p>
               <p><b>What I built:</b> country-scoped catalog and pricing, nearest-branch delivery, queued ERP order sync and the AbuAuf Dynamic Links partner API.</p>
               <ul class="stack"><li>Laravel</li><li>MySQL spatial</li><li>Queues</li><li>ERP</li></ul>
+            </div>
+          </a>
+
+          <a class="case case-flag reveal" href="https://www.ecral.com/" target="_blank" rel="noopener">
+            <img src="assets/img/projects/ecral.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>Ecral <span class="flag-tag">Flagship</span> <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Mobility · car rental &amp; limousine booking</p>
+              <p><b>Challenge:</b> bookings change and get cancelled, and money has to go back correctly every time.</p>
+              <p><b>What I built:</b> most of the booking backend (about 57% of its commits): rental and limousine engines, airport pickups, distance pricing, MPGS, wallet, KYC documents and automatic refunds on RabbitMQ queues.</p>
+              <ul class="stack"><li>Laravel</li><li>RabbitMQ</li><li>Payments</li><li>Refunds</li></ul>
+            </div>
+          </a>
+
+          <a class="case case-flag reveal" href="https://www.rihlati.com/en" target="_blank" rel="noopener">
+            <img src="assets/img/projects/rihlati.webp" alt="" width="1200" height="750" loading="lazy">
+            <div class="case-body">
+              <h3>Rihlati <span class="flag-tag">Flagship</span> <span class="out" aria-hidden="true">↗</span></h3>
+              <p class="case-meta">Travel · Umrah packages</p>
+              <p><b>Challenge:</b> the operations team needs to manage packages and content without a developer.</p>
+              <p><b>What I built:</b> about half of the backend: Amazon Payment Services with card tokenization and multi-currency, packages and trips that lock when sold out, traveller documents, membership tiers and the admin.</p>
+              <ul class="stack"><li>Laravel</li><li>APS</li><li>Reverb</li><li>RabbitMQ</li></ul>
             </div>
           </a>
 
@@ -321,27 +432,7 @@
             </div>
           </a>
 
-          <a class="case reveal" href="https://www.ecral.com/" target="_blank" rel="noopener">
-            <img src="assets/img/projects/ecral.webp" alt="" width="1200" height="750" loading="lazy">
-            <div class="case-body">
-              <h3>Ecral <span class="out" aria-hidden="true">↗</span></h3>
-              <p class="case-meta">Car rental &amp; limousine booking</p>
-              <p><b>Challenge:</b> bookings change and get cancelled, and money has to go back correctly every time.</p>
-              <p><b>What I built:</b> the booking backend with card payments, automatic refunds and InstaPay / bank-transfer refund flows.</p>
-              <ul class="stack"><li>Laravel</li><li>Payments</li><li>Refunds</li></ul>
-            </div>
-          </a>
 
-          <a class="case reveal" href="https://www.rihlati.com/en" target="_blank" rel="noopener">
-            <img src="assets/img/projects/rihlati.webp" alt="" width="1200" height="750" loading="lazy">
-            <div class="case-body">
-              <h3>Rihlati <span class="out" aria-hidden="true">↗</span></h3>
-              <p class="case-meta">Umrah packages</p>
-              <p><b>Challenge:</b> the operations team needs to manage packages and content without a developer.</p>
-              <p><b>What I built:</b> a Laravel 12 + Filament 3 admin panel and a modular CMS back end.</p>
-              <ul class="stack"><li>Laravel 12</li><li>Filament 3</li><li>CMS</li></ul>
-            </div>
-          </a>
 
           <a class="case reveal" href="https://www.exception-group.com/" target="_blank" rel="noopener">
             <img src="assets/img/projects/exception.webp" alt="" width="1200" height="750" loading="lazy">
@@ -349,7 +440,7 @@
               <h3>Exception Group <span class="out" aria-hidden="true">↗</span></h3>
               <p class="case-meta">Patisserie chain · Egypt &amp; Saudi Arabia</p>
               <p><b>Challenge:</b> one brand selling in two countries, Arabic-first, with branch pickup and custom cake orders.</p>
-              <p><b>What I built:</b> backend work on the storefront: per-country stores, branch selection and ordering.</p>
+              <p><b>What I built:</b> WooCommerce backend work for Egypt and KSA: branch pickup by area, delivery-date handling, mobile-app checkout and OTP password reset, with staging and production CI/CD.</p>
               <ul class="stack"><li>Laravel</li><li>Multi-country</li><li>RTL</li></ul>
             </div>
           </a>
@@ -364,7 +455,7 @@
             <p class="when">Jun 2024 — Nov 2026</p>
             <div>
               <h3>Backend Team Leader &amp; Senior PHP Developer · <span>MitchDesigns</span></h3>
-              <p>I lead a cross-functional team of backend and frontend developers and QA testers, delivering for 15+ brands. I set the architecture, review the code and own MySQL design and DevOps: per-client CI/CD on GitHub Actions, Docker, Nginx/PHP-FPM, Cloudflare and Hetzner. I also introduced AI coding agents into how the team works, with human review on everything that ships.</p>
+              <p>I lead a cross-functional team of backend and frontend developers and QA testers, delivering for 15+ brands in e-commerce, fintech and payments, travel, mobility and corporate. I set the architecture, review the code and own MySQL design and DevOps: per-client CI/CD on GitHub Actions, Docker, Nginx/PHP-FPM, Cloudflare and Hetzner. I also introduced AI coding agents into how the team works, with human review on everything that ships.</p>
               <ul class="stack"><li>Team leadership</li><li>Laravel 11</li><li>Filament 3</li><li>MySQL</li><li>Redis</li><li>Docker</li><li>GitHub Actions</li></ul>
             </div>
           </li>
@@ -372,8 +463,8 @@
             <p class="when">Oct 2023 — Jun 2024</p>
             <div>
               <h3>Senior PHP Developer · <span>MitchDesigns</span></h3>
-              <p>I built web applications and WooCommerce stores for brands and institutions, including El Gouna (Orascom Development), and managed the MySQL databases and Linux servers behind them.</p>
-              <ul class="stack"><li>PHP</li><li>Laravel</li><li>WordPress</li><li>Linux</li></ul>
+              <p>I built web applications, WordPress sites and WooCommerce stores for brands and institutions, including El Gouna (Orascom Development), Exception Group and Lychee: custom themes, WooCommerce checkout and branch logic, REST APIs for mobile apps, and the MySQL databases and Linux servers behind them.</p>
+              <ul class="stack"><li>PHP</li><li>Laravel</li><li>WordPress</li><li>WooCommerce</li><li>Linux</li></ul>
             </div>
           </li>
           <li class="job reveal">
@@ -396,8 +487,10 @@
         <div class="toolbox reveal">
           <h3>What I work with</h3>
           <dl>
-            <div><dt>Core</dt><dd>PHP, Laravel, Filament, Livewire, MySQL, Redis, REST, OpenAPI</dd></div>
-            <div><dt>Payments</dt><dd>MPGS (3DS2, Hosted Session/Checkout, tokenization), Stripe, Apple Pay, Paymob, Geidea, N-Genius, APS</dd></div>
+            <div><dt>Core</dt><dd>PHP, Laravel, Filament, Livewire, MySQL, Redis, RabbitMQ, Laravel Reverb, REST, OpenAPI</dd></div>
+            <div><dt>Payments</dt><dd>MPGS (3DS2, Hosted Session/Checkout, tokenization), Stripe, Apple Pay, Paymob, Geidea, N-Genius, APS, InstaPay, wallets, multi-currency, refunds</dd></div>
+            <div><dt>Integrations</dt><dd>Hostaway PMS, Retail Hub &amp; MS Dynamics ERP, Google Maps &amp; Distance Matrix, RxNorm, Campaign Monitor, Resend</dd></div>
+            <div><dt>WordPress</dt><dd>Custom themes, WooCommerce hooks and checkout, headless WooCommerce REST API (JWT), WooCommerce payment gateways (MPGS, Paymob, Geidea, InstaPay), ACF Pro, Rank Math, WP Rocket, Redis object cache, Campaign Monitor, hardening, GitHub Actions deploys, migration to Laravel</dd></div>
             <div><dt>Infrastructure</dt><dd>Docker, GitHub Actions, Nginx, PHP-FPM, Ubuntu, Cloudflare, Hetzner</dd></div>
             <div><dt>Security</dt><dd>Sanctum, Passport, OAuth, JWT, OTP / passwordless, Spatie RBAC, audit logging</dd></div>
             <div><dt>AI</dt><dd>OpenAI API (content, images, SEO), LLM integration, Claude Code</dd></div>
@@ -413,7 +506,7 @@
           <p class="big">If you're building something that has to hold up under real traffic and real money, I'd like to hear about it.</p>
           <p>I'm open to Software Engineer, Backend Engineer and AI Engineer roles. Email is the quickest way to reach me, and I reply.</p>
           <p><a class="mail" href="mailto:nadermohamed.19980@gmail.com">nadermohamed.19980@gmail.com</a></p>
-          <p class="links"><a href="https://www.linkedin.com/in/nader-mohamed-54393b191" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="https://github.com/nadermohamed98" target="_blank" rel="noopener">GitHub ↗</a> <a href="assets/Nader_Mohamed_CV_2026.pdf" download>CV (PDF) ↓</a></p>
+          <p class="links"><a href="https://www.linkedin.com/in/nader-mohamed-54393b191" target="_blank" rel="noopener">LinkedIn ↗</a> <a href="https://github.com/nadermohamed98" target="_blank" rel="noopener">GitHub ↗</a> <a href="assets/Nader_Mohamed_CV_2026.pdf" target="_blank" rel="noopener" data-cv-view>View CV ↗</a> <a href="assets/Nader_Mohamed_CV_2026.pdf" download>CV (PDF) ↓</a></p>
         </div>
       </section>
 
@@ -423,6 +516,18 @@
     </main>
   </div>
 
-  <script src="assets/js/main.js?v=2" defer></script>
+  <dialog class="cv-modal" id="cv-modal" aria-labelledby="cv-modal-title">
+    <div class="cv-modal-bar">
+      <h2 id="cv-modal-title">Nader Mohamed · CV</h2>
+      <div class="cv-modal-actions">
+        <a class="btn" href="assets/Nader_Mohamed_CV_2026.pdf" download>Download</a>
+        <a class="btn" href="assets/Nader_Mohamed_CV_2026.pdf" target="_blank" rel="noopener">Open in new tab</a>
+        <button class="cv-close" type="button" aria-label="Close CV" autofocus>&times;</button>
+      </div>
+    </div>
+    <iframe title="Nader Mohamed CV (PDF)" loading="lazy"></iframe>
+  </dialog>
+
+  <script src="assets/js/main.js?v=3" defer></script>
 </body>
 </html>
